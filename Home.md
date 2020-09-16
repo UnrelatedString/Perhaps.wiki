@@ -5,3 +5,5 @@ Some level of Jelly-like, or more broadly APL-family-like, tacit syntax, but how
 Thinking about the idea of secondary return values gave me the idea of some constraint functions having *no* return values, as opposed to, say, passing the input through. This would also be relevant for inverting nilads, turning them into equality checks. Not entirely sure what the best way would be to determine what parses into the no-return chain as opposed to what supplies the value used afterwards would be though... might want to study some Brachylog answers with `∧`s in them for some inspiration.
 
 Also, for some builtins the inverses of which are builtins in their own right, perhaps draw a distinction between "obverse" and "true inverse", such that there's some additional use for inverting them yourself without it getting in the way of functionality like "under".
+
+On a different note, there should be some way to enable memoizing user-defined functions, especially where recursion is concerned; perhaps a flag. Maybe also a flag for `Int` versus `Integer`, with `Integral a` being worked with directly, not that it should really matter.
