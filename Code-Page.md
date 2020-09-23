@@ -7,7 +7,7 @@ General aesthetic ideas... wouldn't be a bad idea to encode some properties of f
 Should coincide with ASCII for printable characters plus linefeed--can't really think of a good use for tab, just use escapes or similar if a challenge needs it for something:
 
 |  |\_0|\_1|\_2|\_3|\_4|\_5|\_6|\_7|\_8|\_9|\_A|\_B|\_C|\_D|\_E|\_F
----|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---
+:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:
 **0\_**|�|�|�|�|�|�|�|�|�|`\n`|�|�|�|�|�|�
 **1\_**|�|�|�|�|�|�|�|�|�|�|�|�|�|�|�|�
 **2\_**|` `|`!`|`"`|`#`|`$`|`%`|`&`|`'`|`(`|`)`|`*`|`+`|`,`|`-`|`.`|`/`
