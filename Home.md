@@ -7,3 +7,5 @@ Thinking about the idea of secondary return values gave me the idea of some cons
 Also, for some builtins the inverses of which are builtins in their own right, perhaps draw a distinction between "obverse" and "true inverse", such that there's some additional use for inverting them yourself without it getting in the way of functionality like "under".
 
 On a different note, there should be some way to enable memoizing user-defined functions, especially where recursion is concerned; perhaps a flag. Maybe also a flag for `Int` versus `Integer`, with `Integral a` being worked with directly, not that it should really matter.
+
+How to address redundancy between findalls and vectorization? Unify the mechanisms and rework choices into more transparent implicit lazy maps! Raises the question of how much to concat-map versus deep map--where is structure desirable? Pure deep map makes `[]` ambiguous--empty, or fail? Maybe track depth, maybe just make listification explicit
