@@ -10,4 +10,8 @@ Where an inverse of a builtin is itself a builtin, attempt to have divergent beh
 
 Memoize recursive integer functions? Adding a certain amount of type checking into the whole mess won't make this any easier for me to actually bother writing, but if it's justified maybe it'll actually help me feel better about internal design decisions--I don't want to feel like I'm ripping off Husk when I'm already ripping off Brachylog and Jelly, but it really wouldn't be.
 
-How to address redundancy between findalls and vectorization? Unify the mechanisms and rework choices into more transparent implicit lazy maps! Raises the question of how much to concat-map versus deep map--where is structure desirable? Pure deep map makes `[]` ambiguous--empty, or fail? Maybe track depth, maybe just make listification explicit... Rank system for functions??
+Rank system for functions?? Choice is an axis
+
+Any reason not to make vectorization strategy for dyads some recursive kind of zipwith? Guess it depends on how to handle non-matching shapes--truncate, cycle, outer product, or even fail?
+
+For functions of lists, could have first-axis leading-axis pairs APL style, perhaps with modifiers to accommodate more exotic choices of axes--second axis, second-to-leading axis, choice axis, force map over digits/ranges... raises question of if perhaps arrays must have a single defined depth, or if flexibility could be advantageous. Reminds me, consider homogeneous array types? The idea appeals to me, but I can't think of how useful it would actually be
