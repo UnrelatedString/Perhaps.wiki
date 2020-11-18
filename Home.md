@@ -15,3 +15,5 @@ Rank system for functions?? Choice is an axis
 Any reason not to make vectorization strategy for dyads some recursive kind of zipwith? Guess it depends on how to handle non-matching shapes--truncate, cycle, outer product, or even fail?
 
 For functions of lists, could have first-axis leading-axis pairs APL style, perhaps with modifiers to accommodate more exotic choices of axes--second axis, second-to-leading axis, choice axis, force map over digits/ranges... raises question of if perhaps arrays must have a single defined depth, or if flexibility could be advantageous. Reminds me, consider homogeneous array types? The idea appeals to me, but I can't think of how useful it would actually be
+
+Heterogeneous depth and type could be *necessary* for choice, in fact, unless there's simply no construct like Brachylog's `|` (Prolog `;`), which wouldn't be all that nice to do without. Depth could be accounted for with wrapping as needed only if infinite recursion is either forbidden or restricted to cases which preserve depth, but neither of those make a lick of sense for a language that seeks to avoid having useless errors!
