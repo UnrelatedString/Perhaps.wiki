@@ -1,15 +1,15 @@
 # WIP
 
-Some obvious structures to work with:
+Parsing stages:
 
-- forks (maybe generalize, probably not)
-- nilad-dyad/dyad-nilad pairs (or should I say, (0,1)(2,x)/(2,x)(0,1) pairs?)
-- ...just normal chaining I guess. Wouldn't be a terrible idea to abstract *everything* down to ultimately being a bunch of monads one after the other. Still haven't a clue about going forward with multi-returns but that might be either a good or terrible way to manage them
+1. dyad-nilad/nilad-dyad binding
+2. operator swap ("cursedfix")
+3. left to right pattern match
 
-Nilad-dyad/dyad-nilad pairs should probably fuse before most "quicks" are applied, but I'm not sure how much else it would make sense to accord that level of priority to.
+Operators, being internally postfix, could operate on a stack of functions as they're sort of implied to in Jelly, or they could participate in pattern-matching directly.
 
-Maybe default constraints to pass their argument(s) through, but parse more complicated structures in a way that treats them differently? How to constrain right argument naturally?
+Operator swap might need to be aware of arity, or it could insert a special token to be handled the same way as other missing arguments in the same stage when attempting to swap off the end of the program. Should multiple missing arguments consume other lines? What to do if no other lines--cycle around, use defaults, copy one in particular? I'm sort of thinking that maybe I'd want some operators to be worthwhile as *entire programs* unto themselves, which would mean defaults, but that would be functionality that can't be practically accessed in other situations--it would be the equivalent of hardcoding the empty program to print Hello, World. That's actually not a terrible idea... having exceptional functionality for an empty *line* could effectively make that a two-byte builtin, and in a sense it's a waste of that space to assign it to the identity function.
 
-Nilads between monads... implicit equality constraint, or just replace left argument? (Nilad after monad at the end of a line should definitely be an equality constraint)
+Chain pattern matching probably ought to just follow Jelly's example, after accounting for dyad-nilad binding. Where unbound nilads exist, they could split the chain--if a monadic chain encounters an unbound nilad, that nilad becomes the initial value of and left argument to a new dyadic chain the right argument of which is the value of the monadic chain; if a dyadic chain encounters an unbound nilad that nilad becomes the initial value of a new dyadic chain the right argument to which is the original dyadic chain's right argument and the left argument to which is the value of the original dyadic chain. If a line ends with an unbound nilad... implicit equality check? Ignore entirely? Perhaps if multiple unbound nilads occur in sequence within a line, the same behavior could be triggered, so maybe it could set the right argument? Plenty of options...
 
-Kind of want "quicks"/"operators"/"adverbs"/whatever to precede what they modify, but the more I think about that with left to right evaluation the more that seems like a terrible idea. If prefix, apply to whole rest of line if at end, if suffix, apply to whole rest of line if at beginning. Having some doubts about giving in to my aesthetic sensibilities and allowing some to take a left and right argument, rather than both to the same side, but perhaps if they take a left and right argument, both behaviors could be admitted!
+...also maybe binding should also occur as part of pattern-matching, for the sake of working nicely with operators in some respects, even though the swap should respect pairs...
