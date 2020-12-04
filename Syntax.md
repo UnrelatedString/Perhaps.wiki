@@ -13,3 +13,13 @@ Operator swap might need to be aware of arity, or it could insert a special toke
 Chain pattern matching probably ought to just follow Jelly's example, after accounting for dyad-nilad binding. Where unbound nilads exist, they could split the chain--if a monadic chain encounters an unbound nilad, that nilad becomes the initial value of and left argument to a new dyadic chain the right argument of which is the value of the monadic chain; if a dyadic chain encounters an unbound nilad that nilad becomes the initial value of a new dyadic chain the right argument to which is the original dyadic chain's right argument and the left argument to which is the value of the original dyadic chain. If a line ends with an unbound nilad... implicit equality check? Ignore entirely? Perhaps if multiple unbound nilads occur in sequence within a line, the same behavior could be triggered, so maybe it could set the right argument? Plenty of options...
 
 ...also maybe binding should also occur as part of pattern-matching, for the sake of working nicely with operators in some respects, even though the swap should respect pairs... but if swap respects pairs, then it would be impossible to bind a dyad derived from an operator on a dyad! (unless the case in which the operator lies between the dyad and the nilad is special-cased to do that, rather than the other way around...)
+
+Alternatively, binding can occur on a stack alongside operator parsing. This might save a lot of effort.
+
+So, the real stages:
+
+1. tokenize
+2. split chains
+3. operator swap
+4. operators + binding
+5. left to right pattern match and evaluate
