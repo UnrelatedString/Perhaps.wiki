@@ -25,3 +25,5 @@ Infixy meta stuff requires precedence in a way suffix wouldn't... if, say, `FuG$
 Internally, should the right argument to a chain be a single choice, or should the data state of the program be a list of larg rarg pairs? I've been leaning towards the latter, but having just now thought of just doing the former, it makes a damned good bit of sense--when introducing a new rarg with choice involved, just treat it all as a single dyad
 
 Instead of a few dedicated builtins for accessing other lines of the program, maybe overwrite some otherwise-defined builtins based on how many lines are above/below the current one? The first few would have to be relatively niche, but still worth assigning a single byte to, and across all three arities...
+
+Choice can handle monads just fine--`scanl (>>)`
