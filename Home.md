@@ -27,3 +27,5 @@ Internally, should the right argument to a chain be a single choice, or should t
 Instead of a few dedicated builtins for accessing other lines of the program, maybe overwrite some otherwise-defined builtins based on how many lines are above/below the current one? The first few would have to be relatively niche, but still worth assigning a single byte to, and across all three arities...
 
 Choice can handle monads just fine--`scanl (>>)`
+
+I'm vaguely remembering a thought I had about operators being bijective with regards to arity, for the purposes of modifying variadic trains in a variadic context.
