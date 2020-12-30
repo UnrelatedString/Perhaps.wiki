@@ -28,4 +28,6 @@ Instead of a few dedicated builtins for accessing other lines of the program, ma
 
 Choice can handle monads just fine--`scanl (>>)`
 
-I'm vaguely remembering a thought I had about operators being bijective with regards to arity, for the purposes of modifying variadic trains in a variadic context.
+I'm vaguely remembering a thought I had about operators being bijective with regards to arity, for the purposes of modifying variadic trains in a variadic context. Obviously that can't be precisely true for non-unary operators, but there's at most one variadic operand, so the principle can remain...?
+
+Operator to bind dyad-monad forks where the monad handles the right argument, perhaps as a full replacement for Jelly's `}`--no such replacement for `{` because that wouldn't make any sense at all
