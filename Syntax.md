@@ -18,6 +18,8 @@ Alternatively, binding can occur on a stack alongside operator parsing. This mig
 
 ...what even is the point of binding again? Could just not count nilads when taking operator arguments--would also account for stuff like Jelly's `¡`, although that in particular might be better off taking the repetition count as a function argument... sometimes? I really need to think more about triads... `/` might be a better example, even though I'm not entirely sure I'd want windowed reduce, but at the same time I can't think of anything better to do with a nilad argument.
 
+Wait, no, binding is still a good idea for operators that take multiple arguments
+
 Screw it operators swap the other way and are evaluated as prefix because unary operators being prefix would just be wrong. Imagine reducing by addition with `/+`. No. I also don't really want to make unary operators exempt from the swap, and in terms of readability having a clusterfuck of operators on the left would inform things better than on the right.
 
 So, the real stages:
