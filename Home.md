@@ -33,3 +33,5 @@ I'm vaguely remembering a thought I had about operators being bijective with reg
 Operator to bind dyad-monad forks where the monad handles the right argument, perhaps as a full replacement for Jelly's `}`--no such replacement for `{` because that wouldn't make any sense at all
 
 Prefer infinite lists over janky operator arguments--does raise question of how to handle >2 inputs cleanly. Full program approach not desirable--maybe just have an operator for (re)introducing nilad values, maybe add some kind of limited triad train parsing... stack mode?
+
+Funny code page use idea: assign backtick to something relevant only to large programs, to avoid Markdown inline code formatting hassles 
