@@ -35,3 +35,5 @@ Operator to bind dyad-monad forks where the monad handles the right argument, pe
 Prefer infinite lists over janky operator arguments--does raise question of how to handle >2 inputs cleanly. Full program approach not desirable--maybe just have an operator for (re)introducing nilad values, maybe add some kind of limited triad train parsing... stack mode?
 
 Funny code page use idea: assign backtick to something relevant only to large programs, to avoid Markdown inline code formatting hassles 
+
+Dyad double-inverses, internally if nothing else, might be desirable for, say, some kind of unfold... that is, if I don't scrap inverses altogether. Without Prolog variables, things like un-length and un-behead could be either damned narrow or even more of a mess... In the case of double-inverses for unfold, perhaps that might be a bit saner in only the context of under.
