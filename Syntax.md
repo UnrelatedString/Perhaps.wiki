@@ -20,12 +20,12 @@ Alternatively, binding can occur on a stack alongside operator parsing. This mig
 
 Wait, no, binding is still a good idea for operators that take multiple arguments
 
-Screw it operators swap the other way and are evaluated as prefix because unary operators being prefix would just be wrong. Imagine reducing by addition with `/+`. No. I also don't really want to make unary operators exempt from the swap, and in terms of readability having a clusterfuck of operators on the left would inform things better than on the right.
+<s>Screw it operators swap the other way and are evaluated as prefix because unary operators being prefix would just be wrong. Imagine reducing by addition with `/+`. No. I also don't really want to make unary operators exempt from the swap, and in terms of readability having a clusterfuck of operators on the left would inform things better than on the right.</s> Staying postfix, and unary operators just *swap again* so they look postfix, because prefix ruins apparent precedence. Has the very pleasant internal consequence of padding both ends with placeholder tokens. Swap exemption would of course make it impossible to propagate a placeholder to the argument of a unary operator.
 
 So, the real stages:
 
 1. tokenize
-2. split chains
+2. split trains
 3. operator swap
 4. operators + binding
 5. left to right pattern match and evaluate
