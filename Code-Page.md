@@ -2,7 +2,9 @@ None yet--create once I have a better idea of what deserves to be one byte versu
 
 General aesthetic ideas... wouldn't be a bad idea to encode some properties of functions in their representation like Jelly's uppercase monads and lowercase dyads, and underdots for inverses (although that obviously won't enter into Perhaps... except where I deem it appropriate for an inverse to occupy its own codepoint, I suppose). All has to look good in DVSM
 
-"Under" could be `⍢` as it is in APL, or it could be something more along the lines of `ṵ`, `≈`, `⩯`, `⊱`, `↴`... the tilde-based possibilities being on account of that I'll probably use `~` for inverses as I've grown accustomed to it. `ṵ` might be kind of mnemonic, but `≈` would probably look the nicest.
+"Under" could be `⍢` as it is in APL, or it could be something more along the lines of `ṵ`, `≈`, `⩯`, `⊱`, `↴`... the tilde-based possibilities being on account of that I'll probably use `~` for inverses as I've grown accustomed to it. `ṵ` might be kind of mnemonic, but `≈` would probably look the nicest. 
+
+Pre-minimized integer (by line?) could be `Δ` as sort of a reference to `≜` as well as the likely-somewhat-common use case as the difference between things.
 
 Choose one non-Latin script to draw a lot of stuff from for typability on systems with a swap-keyboard shortcut? I almost want to go with Cyrillic, but compared with Greek there's a bit too much visual overlap--not that that wouldn't be an issue with Greek capitals, but hey, the more lowercase the prettier either way. Other options could 1. be too hard to keep straight for Latin alphabet users such as myself and 2. not look too nice in DVSM, although apparently it *mostly* covers Armenian and Georgian so I could consider having some fun with those
 
